@@ -197,14 +197,6 @@ These improvements can help evolve the project into a more comprehensive databas
 
 ---
 
-## 📸 Project Dashboard
-
-### Bank Management System – Database Overview
-
-![Bank Management System Dashboard](screenshots/bank_management_dashboard.png)
-
-*Illustrative visualization of the database structure, tables, SQL operations and execution results.*
-
 
 
 ## 👨‍💻 Developer
